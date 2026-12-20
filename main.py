@@ -1,0 +1,10 @@
+print("================================")
+print("   E-COMMERCE SORTING ENGINE")
+print("================================")
+
+print("Layihə başladıldı!")
+print("Proqramlasdirma dili: Python")
+print("Alqoritmlər:")
+print("1. Insertion Sort")
+print("2. Merge Sort")
+print("3. Quick Sort")
